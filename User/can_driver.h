@@ -1,0 +1,10 @@
+//
+// Created by Echo-RWN on 2026/7/12.
+//
+
+#ifndef RM_DRONE_DIRECTIONLIGHT_FW_CAN_DRIVER_H
+#define RM_DRONE_DIRECTIONLIGHT_FW_CAN_DRIVER_H
+
+extern void Can_Driver_Init(void);
+
+#endif //RM_DRONE_DIRECTIONLIGHT_FW_CAN_DRIVER_H
