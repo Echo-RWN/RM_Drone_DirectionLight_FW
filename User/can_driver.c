@@ -53,7 +53,7 @@ void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef * hcan)
         {
             if (can_rx_header.DLC >= 1)
             {
-                if (can_rx_data[0] <= 8)
+                if (can_rx_data[0] <= 10)
                 {
                     action = (ActionType)can_rx_data[0];
                 }
